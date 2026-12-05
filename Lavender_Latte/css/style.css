@@ -1,0 +1,452 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color:#F5EFFA ;   /* soft lavender-tinted white */
+    color: #3B284C;              /* deep plum/dark violet text */
+    line-height: 1.6;
+}
+
+/* ---------- HEADER & NAVIGATION ---------- */
+header {
+    background-color: #5E3A73;    /* dark lavender (DMC 208 / swatch) */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #D4AF37;  /* rich metallic gold accent */
+    position: sticky;             /* stays at top when scrolling */
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #F4D06F;               /* warm gold logo */
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #F5EFFA;               /* soft light lavender text */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #F4D06F;               /* gold on hover / current page */
+    border-bottom: 2px solid #D4AF37;
+    padding-bottom: 3px;
+}
+
+/* ---------- HERO SECTION (Home page) ---------- */
+#hero {
+    background: linear-gradient(135deg, #4B2C5E, #74518C); /* rich dark lavender gradient */
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: #EFE6F7;
+    margin-bottom: 30px;
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+    display: inline-block;
+    background-color: #D4AF37;     /* golden accent */
+    color: #3B284C;                /* dark violet text for readability */
+    padding: 12px 30px;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c1a552;     /* brighter gold on hover */
+}
+
+/* ---------- INTRO SECTION (Home) ---------- */
+.intro {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F5EBD6;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    color: #5E3A73;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* ---------- HIGHLIGHTS (Home & About) ---------- */
+.highlights {
+    display: flex;
+    gap: 30px;
+    padding: 60px 40px;
+    justify-content: center;
+    background-color: #EFE8F6;    /* soft lavender tint */
+    flex-wrap: wrap;              /* allows wrapping on small screens */
+}
+
+.card {
+    background-color: #FFF8E7;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 4px solid #74518C; /* dark lavender accent bar */
+    box-shadow: 0 4px 15px rgba(94, 58, 115, 0.15);
+    flex: 1;
+    min-width: 240px;
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #5E3A73;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #4A3B54;
+    font-size: 0.95rem;
+}
+
+/* ---------- HOME SPECIALS & QUOTE ---------- */
+.home-specials {
+    padding: 60px 40px;
+    background-color: #FFF8E7;
+    text-align: center;
+}
+
+.home-specials h2 {
+    font-size: 2rem;
+    color: #5E3A73;
+    margin-bottom: 10px;
+}
+
+.home-specials .section-subtitle {
+    color: #6B567A;
+    margin-bottom: 35px;
+    font-size: 1.05rem;
+}
+
+.specials-row {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.special-box {
+    background-color: #F6F1FA;
+    border: 1px solid #D9C8E6;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 260px;
+    max-width: 420px;
+    text-align: left;
+}
+
+.special-box h3 {
+    color: #5E3A73;
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+}
+
+.special-box p {
+    color: #4A3B54;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.special-tag {
+    display: inline-block;
+    background-color: #5E3A73;
+    color: #F4D06F;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 15px;
+}
+
+.visit-banner {
+    background-color: #5E3A73;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.visit-banner h2 {
+    color: #F4D06F;
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+}
+
+.visit-banner p {
+    color: #EFE6F7;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    font-size: 1.05rem;
+}
+
+/* ---------- PAGE TITLE (Menu, About, Contact) ---------- */
+.page-title {
+    background: linear-gradient(135deg, #4B2C5E, #74518C);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-title h1 {
+    font-size: 2.5rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    font-size: 1.1rem;
+    color: #EFE6F7;
+}
+
+/* ---------- MENU PAGE (More Breathing Room) ---------- */
+.menu-section {
+    padding: 70px 40px;
+    background-color:#F5EFFA ;
+}
+
+.menu-section:nth-child(even) {
+    background-color: #F5EFFA;    /* soft lavender alternate background */
+}
+
+.menu-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #5E3A73;
+    margin-bottom: 40px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 40px;                    /* wider spacing so cards don't feel crowded */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    background-color:  #FFF8E7;
+    border: 1px solid #DFD1EA;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(94, 58, 115, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(94, 58, 115, 0.22);
+}
+
+.menu-item h3 {
+    color: #5E3A73;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+}
+
+.menu-item p {
+    color: #4A3B54;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.price {
+    display: inline-block;
+    background-color: #5E3A73;
+    color: #F4D06F;
+    border: 1px solid #D4AF37;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+/* ---------- ABOUT PAGE ---------- */
+.about-section {
+    padding: 50px 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color:#F5EBD6;
+}
+
+.about-section h2 {
+    color: #5E3A73;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    font-size: 1.05rem;
+    color: #4A3B54;
+}
+
+/* ---------- CONTACT PAGE ---------- */
+.contact-wrapper {
+    display: flex;
+    gap: 40px;
+    padding: 60px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+    background-color:  #FFF8E7;
+    padding: 35px;
+    border-radius: 15px;
+    border-top: 4px solid #74518C;
+    box-shadow: 0 4px 15px rgba(94, 58, 115, 0.15);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #5E3A73;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 5px;
+    color: #5E3A73;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 2px solid #DFD1EA;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color:  #FFF8E7;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #74518C;        /* dark lavender border when clicked */
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #4B2C5E;
+    text-align: center;
+    padding: 20px;
+    color: #F4D06F;
+    font-size: 0.9rem;
+    border-top: 3px solid #D4AF37;
+}
+
+/* ---------- RESPONSIVE (for tablets & phones) ---------- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .highlights {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-wrapper {
+        flex-direction: column;
+    }
+}
+
+.menu-img {
+    width: 100%;          
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;  
+}
+.hero-image img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+}
