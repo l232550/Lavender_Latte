@@ -1,6 +1,6 @@
 # Lavender Latte Café Website
 
-A static, multi-page website designed for a café named "Lavender Latte". The website features a cozy, pastel aesthetic using lavender, lilac, and baby blue colors. 
+A static, multi-page website designed for a café named "Lavender Latte". The website features a cozy aesthetic using dark lavender, pale lilac, soft gold and cream colors. 
 
 ## Technologies Used
 - HTML5 (Structure)
