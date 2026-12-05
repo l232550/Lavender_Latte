@@ -8,11 +8,12 @@ A static, multi-page website designed for a café named "Lavender Latte". The we
 - Visual Studio Code
 
 ## Presented By:
+### Group Members
 - Ayesha Nadeem      (26F-0051)
 - Mayra Manzoor      (26F-0023)
 - Zainab Zahid       (26F-0012)
 
- ### Section: 
+ ### Section
  AI-1A
 
 ## Presented To:
